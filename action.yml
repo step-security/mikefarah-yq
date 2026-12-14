@@ -13,6 +13,6 @@ outputs:
     description: "The complete result from the yq command being run"
 runs:
   using: 'docker'
-  image: 'docker://ghcr.io/step-security/mikefarah-yq:v4.53.3@sha256:5c311bed16c3cb5afa4e889013e5b5b25614f4ce3e8d4335e84481a60e4c549d' # v4.53.3
+  image: 'docker://ghcr.io/step-security/mikefarah-yq:v4.54.3@sha256:6d9ab54fb436e029e1321f2b9090a38685327bd7c1e25d3cd0a8737f73d36490' # v4.54.3
   args:
     - ${{ inputs.cmd }}
